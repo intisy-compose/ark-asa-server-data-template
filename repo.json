@@ -1,0 +1,11 @@
+{
+  "format": 4,
+  "name": "ark-asa-server-data-template",
+  "description": "Default ARK: Survival Ascended server data for game-compose; swap in your own with data.sh use ark-asa",
+  "topics": [
+    "game-compose",
+    "game-server",
+    "server-data",
+    "template"
+  ]
+}
